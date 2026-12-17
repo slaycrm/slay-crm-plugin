@@ -18,7 +18,7 @@
     "meetings",
     "sweden"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.slaycrm.eu/en/mcp",
   "supportUrl": "https://www.slaycrm.eu/support",
   "privacyPolicyUrl": "https://www.slaycrm.eu/en/privacy",
