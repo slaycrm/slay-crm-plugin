@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "slay-crm": {
+      "type": "http",
+      "url": "https://www.slaycrm.eu/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "slay-crm",
+  "version": "0.1.0",
+  "description": "Review your sales pipeline, prepare for customer meetings, and record follow-ups in Slay CRM from Claude.",
+  "author": {
+    "name": "KenDev AB",
+    "url": "https://www.slaycrm.eu"
+  },
+  "homepage": "https://www.slaycrm.eu",
+  "repository": "https://github.com/slaycrm/slay-crm-plugin",
+  "license": "MIT",
+  "keywords": [
+    "crm",
+    "sales",
+    "field-sales",
+    "pipeline",
+    "meetings",
+    "sweden"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://www.slaycrm.eu/en/mcp",
+  "supportUrl": "https://www.slaycrm.eu/support",
+  "privacyPolicyUrl": "https://www.slaycrm.eu/en/privacy",
+  "termsOfServiceUrl": "https://www.slaycrm.eu/en/terms"
+}

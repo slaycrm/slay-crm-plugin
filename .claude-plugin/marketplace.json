@@ -1,0 +1,15 @@
+{
+  "name": "slaycrm",
+  "description": "Official Slay CRM plugin for Claude Code, from KenDev AB.",
+  "owner": {
+    "name": "KenDev AB",
+    "url": "https://www.slaycrm.eu"
+  },
+  "plugins": [
+    {
+      "name": "slay-crm",
+      "source": "./",
+      "description": "Review your sales pipeline, prepare for customer meetings, and record follow-ups in Slay CRM from Claude."
+    }
+  ]
+}
