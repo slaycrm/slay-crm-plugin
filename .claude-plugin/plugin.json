@@ -1,7 +1,7 @@
 {
   "name": "slay-crm",
   "displayName": "Slay CRM",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Review your sales pipeline, prepare for customer meetings, and record follow-ups in Slay CRM from Claude.",
   "author": {
     "name": "KenDev AB",

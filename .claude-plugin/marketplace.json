@@ -9,7 +9,7 @@
     {
       "name": "slay-crm",
       "source": "./",
-      "description": "Review your sales pipeline, prepare for customer meetings, and record follow-ups in Slay CRM from Claude."
+      "description": "The Slay CRM connector for Claude Code."
     }
   ]
 }
