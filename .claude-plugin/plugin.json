@@ -1,8 +1,8 @@
 {
   "name": "slay-crm",
   "displayName": "Slay CRM",
-  "version": "0.2.0",
-  "description": "Review your sales pipeline, prepare for customer meetings, and record follow-ups in Slay CRM from Claude.",
+  "version": "0.2.1",
+  "description": "Review your sales pipeline, prepare for customer meetings, and record follow-ups in Slay CRM from Claude. Its tools can create, update and delete CRM records, and send email from your connected mailbox after you approve a preview.",
   "author": {
     "name": "KenDev AB",
     "url": "https://www.slaycrm.eu"
