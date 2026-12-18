@@ -10,34 +10,42 @@ reports.
 ## How it works
 
 The plugin adds the hosted Slay CRM connector
-(`https://www.slaycrm.eu/api/mcp`, Streamable HTTP with OAuth sign-in). It
-is the same connector as the Slay CRM listing in the Claude directory, so you
-see one set of tools even if you have both. Claude acts as you, with your
-Slay permissions, and every change is recorded in the CRM's history. Nothing
-runs on your computer.
+(`https://www.slaycrm.eu/api/mcp`, Streamable HTTP with OAuth sign-in). If
+you also add Slay CRM as a connector on claude.ai, you see one set of tools.
+Every change is recorded in the CRM's history. Nothing runs on your computer.
 
 ## What Claude can do in your name
 
-Besides reading your CRM data, the connector's tools can make these changes
-as you:
+Claude acts as you, within your Slay CRM permissions. Besides reading your
+CRM data and, if you connected one, the messages in your own Gmail or
+Microsoft 365 mailbox (without marking them as read), the connector's tools
+can:
 
-- **Create and change records:** companies, contacts, deals (including
-  moving stage and closing as won or lost), activities, notes, quotes and
-  quote lines, deal lines, projects and buildings, and, for administrators,
-  shared quote templates.
-- **Send email:** if you have connected your Gmail or Microsoft mailbox in
-  Slay, Claude can send a new email, reply to a message, or forward a
-  message from your mailbox. Claude first shows you a preview of the exact
-  recipients and text. Only that previewed message can be sent, and only
+- **Create and update records:** companies, contacts, deals (including
+  moving a stage and closing as won or lost), activities, notes, quotes and
+  their line items, deal line items, projects and buildings. Administrators
+  can also manage shared quote templates. Logging an email in the CRM history
+  only records it and sends nothing.
+- **Notify colleagues:** Claude can assign a record or activity to a
+  colleague, or @mention a colleague in a note. Slay may then notify that
+  colleague in the app and by email.
+- **Send email:** with your mailbox connected in Slay, Claude can send new
+  emails, replies and forwards from it when you explicitly ask. Claude first
+  prepares the exact recipients and text (a forward includes the original
+  message and its attachments), and only that prepared message can be sent,
   once.
-- **Delete:** administrators can delete companies, contacts, deals and
-  activities. Claude must confirm the exact record, and the record goes to
-  the recycle bin, where it can be restored. Quote lines, deal lines and
-  project memberships can also be removed.
+- **Delete:** deleting a company, contact, deal or activity only works if
+  you are a workspace administrator, and Claude must show you the record and
+  get your confirmation first. The record goes to the recycle bin, where an
+  administrator can restore it. Removing a deal or quote line item is
+  permanent. Copying a quote's lines onto its deal replaces all of the deal's
+  existing line items, and editing a draft quote can remove its text and
+  priced rows. Removing a company or contact from a project only unlinks it.
 
-The connector cannot make payments, publish anything, or change who has
-access to your workspace or what their roles are. Marking a quote as sent
-only records its status. It does not email the quote.
+The connector cannot make payments or publish anything. It cannot invite
+users, assign seats, change anyone's role or access, or empty the recycle
+bin. Marking a quote as sent records the status and expiry date, and can
+move the deal to another stage. It does not email the quote to anyone.
 
 You need a Slay CRM account in a workspace with AI assistants enabled. If
 Claude reports `mcp_not_enabled`, ask your workspace administrator or

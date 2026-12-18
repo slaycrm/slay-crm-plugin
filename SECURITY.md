@@ -1,7 +1,7 @@
 # Security
 
-This repository contains only plugin configuration and skill instructions.
-It holds no credentials and no server code. The plugin connects to the hosted
+This repository contains only plugin configuration. It
+holds no credentials and no server code. The plugin connects to the hosted
 Slay CRM endpoint at `https://www.slaycrm.eu/api/mcp` over HTTPS with OAuth
 sign-in.
 

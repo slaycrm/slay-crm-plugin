@@ -1,8 +1,8 @@
 {
   "name": "slay-crm",
   "displayName": "Slay CRM",
-  "version": "0.2.1",
-  "description": "Review your sales pipeline, prepare for customer meetings, and record follow-ups in Slay CRM from Claude. Its tools can create, update and delete CRM records, and send email from your connected mailbox after you approve a preview.",
+  "version": "0.2.2",
+  "description": "Review your sales pipeline, prepare for customer meetings, and record follow-ups in Slay CRM from Claude. Claude acts as you, within your Slay CRM permissions: it can create and update records, notify colleagues it assigns or mentions, read and send emails, replies and forwards from your connected mailbox when you explicitly ask, and delete records. Deleting a company, contact, deal or activity needs you to be an administrator and to confirm, and goes to the recycle bin, where it can be restored; removing a deal or quote line item is permanent.",
   "author": {
     "name": "KenDev AB",
     "url": "https://www.slaycrm.eu"
